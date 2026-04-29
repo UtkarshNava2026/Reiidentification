@@ -1,0 +1,60 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+input/
+.idea/
+.vscode/
+.DS_Store
+
+# Cursor / local tooling
+.cursor/
+
+# Logs
+*.log
+
+# Build / packaging
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Model weights, checkpoints, exported graphs (keep directory via .gitkeep)
+weights/*
+!weights/.gitkeep
+pretrained/
+checkpoints/
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.weights
+*.onnx
+*.engine
+*.trt
+*.plan
+*.safetensors
+*.bin
+*.pb
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.mge
+
+# Video and media (inputs/outputs)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.wmv
+*.flv
+*.gif
+
+# ByteTrack sample assets (download separately if needed)
+ByteTrack/videos/
